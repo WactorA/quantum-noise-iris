@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# 实验产物
+*.png
+*.csv
+results*/
+*.log
+
+# 模型模块（按需取消注释：若想把模型一起入库）
+# hybrid_quantum_deep_learning.py
+
+# 系统/编辑器
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,8 @@
+# 量子噪声实验依赖
+# 注意：PennyLane 0.38 与 autoray 新版本（>=0.7）不兼容（NumpyMimic 已移除），
+# 故 autoray 固定到 0.6.x。若用更新版 PennyLane，可去掉 autoray 的固定。
+pennylane==0.38.0
+autoray==0.6.12
+torch>=2.0
+scikit-learn>=1.0
+numpy<2.0
